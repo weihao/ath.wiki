@@ -15,7 +15,7 @@
 
 ## Version Compatibility
 
-- `1.7` - `1.16.x`
+- `1.7` - `1.18.x`
 
 ## Commands and Permissions
 
